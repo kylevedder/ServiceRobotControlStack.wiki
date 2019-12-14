@@ -17,7 +17,7 @@ This library provides many core computational geometry and math functions with a
 
 # Core Functionality
 
-The stack can be decomposed in specific sections:
+The stack is structured as a control loop, with information flowing through each of the following sections in order.
 
 ## Localization 
 
