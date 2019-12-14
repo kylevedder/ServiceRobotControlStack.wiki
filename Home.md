@@ -11,7 +11,7 @@ This project depends on two external dependencies.
 
 This library provides hot reloading of Lua config files. This allows for parameter tuning on actively running robots without requiring re-compilation or even binary restarts. All configurable parameters in this project are set using `config-reader`. See the [`README.md`](https://github.com/ut-amrl/config-reader/blob/master/README.md) for more information.
 
-## [ut-amrl/amrl_shared_lib](github.com/ut-amrl/amrl_shared_lib)
+## [ut-amrl/amrl_shared_lib](https://github.com/ut-amrl/amrl_shared_lib)
 
 This library provides many core computational geometry and math functions with a focus on robotics. 
 
