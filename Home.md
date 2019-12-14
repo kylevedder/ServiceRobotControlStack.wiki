@@ -1,7 +1,7 @@
 Welcome to the ServiceRobotControlStack wiki!
 
-# Overview
-This is a full control stack for Kobuki Turtlebot2 with a forward facing Hokuyo URG Laser Scanner, allowing for visitation of arbitrary `(x, y)` points on a map.
+# Introduction
+This is a full control stack for Kobuki Turtlebot2 with a forward facing Hokuyo URG Laser Scanner, allowing for visitation of arbitrary `(x, y)` points on a map. A key feature of this control stack is it uses vector maps instead of grid maps, allowing for higher precision and more flexibility in obstacle representation.
 
 # External Libraries
 
