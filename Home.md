@@ -51,11 +51,11 @@ Given a desired command, this system ensures that robot will be safe for the nex
 
 # ROS Nodes
 
-The control stack is configured as a set of ROS nodes, `nav_node` which is deployed both in simulation and on the actual robot, and `simulation_node`, which is a drop-in replacement for the real robot to allow for testing on the desktop.
+The control stack is configured as a set of ROS nodes. `nav_node` is the singular control node, deployed both in simulation and on the actual robot. `simulation_node` which is a drop-in replacement for the real robot's sensors in order to allow for testing on the desktop and in the CI system.
 
 ## `nav_node`
 
-`nav_node` is configured to accept ROS `LaserScan`s and `Twist` odometry readings and emit ROS `Twist` commands on the topics setup for the Kobuki Turtlebot2. This node optionally publishes several debug topics if they are enabled in the associated components.
+`nav_node` is configured to accept ROS `LaserScan` and `Twist` odometry readings and emit ROS `Twist` commands on the topics setup for the Kobuki Turtlebot2. This node optionally publishes several debug topics if they are enabled in the associated components.
 
 ## `simulator_node`
 
