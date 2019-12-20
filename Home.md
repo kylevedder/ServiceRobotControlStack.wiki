@@ -64,3 +64,7 @@ The control stack is configured as a set of ROS nodes. `nav_node` is the singula
 # Tooling and Infrastructure
 
 Development of the control stack is supported by both local and remote tooling. Before every commit, code is linted by `cpplint.py` in order to ensure conformity to the Google C++ style guide, formatted with `clang-format` to ensure uniformity of presentation, and then built to ensure local build success. Tooling then also ensures proper author attribution and date settings with copyright header checks. Once a commit is pushed, a Jenkins CI server runs a build pipeline. This pipeline again runs the above formatting and style checkers, builds the code in Debug and Release mode for both `clang++` and `g++`, and then validates the code by running a series of integration tests of `nav_node` against `simulator_node`, first with standard configuration and then under `valgrind`, a memory error detector, in order to find and catch memory errors as they happen. Code that fails triggers a notification in the `#newstack-ci` channel of the `servicerobots` Slack.
+
+# Future Work
+
+The clustering algorithm needs to be improved for thin objects and the maintenance of the new versus old plan system needs to be updated to handle partially executed plans. 
